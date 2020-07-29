@@ -2,7 +2,7 @@
 
 ## About
 
-[UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): [`[wl_aWVfK]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L22)
+UID: [`[wl_aWVfK]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L22) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) provides an interface for the properties used on all typography structures/components. [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) extends the  [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) type.
 

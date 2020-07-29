@@ -2,7 +2,7 @@
 
 ## About
 
-[UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): [`[wl_EfQ6W]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L48)
+UID: [`[wl_EfQ6W]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L48) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) provides an interface for the global properties used on all structures/components.
 

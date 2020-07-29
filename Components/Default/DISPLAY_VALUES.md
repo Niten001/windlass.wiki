@@ -2,7 +2,7 @@
 
 ## About
 
-[UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): [`[wl_GKg6F]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L29)
+UID: [`[wl_GKg6F]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L29) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [DISPLAY_VALUES](https://github.com/Niten001/windlass/wiki/DISPLAY_VALUES) provides an enumerable interface for the possible values display can take within component properties.
 
