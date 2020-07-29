@@ -1,4 +1,4 @@
-[Home](https://https://github.com/Niten001/windlass/wiki/) / [Components](https://https://github.com/Niten001/windlass/wiki/Components) / [Typography](https://https://github.com/Niten001/windlass/wiki/Typography) / [ALIGN_VALUES](https://github.com/Niten001/windlass/wiki/ALIGN_VALUES)
+[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [ALIGN_VALUES](https://github.com/Niten001/windlass/wiki/ALIGN_VALUES)
 
 ## About
 

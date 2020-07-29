@@ -1,4 +1,4 @@
-[Home](https://https://github.com/Niten001/windlass/wiki/) / [Components](https://https://github.com/Niten001/windlass/wiki/Components) / [Typography](https://https://github.com/Niten001/windlass/wiki/Typography)
+[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography)
 
 ## About
 
