@@ -10,7 +10,7 @@ UID: [`[wl_ObnZD]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String Text(
-    TEXT_PROPERTIES     props   (optional),
+    TEXT_PROPERTIES     props   (required),
 );
 ```
 
@@ -20,4 +20,4 @@ String Text(
 
 Type: [**TEXT_PROPERTIES**](https://github.com/Niten001/windlass/wiki/TEXT_PROPERTIES)
 
-Sets the properties used to generate Windlass text components. Must be an object of type TEXT_PROPERTIES. (optional)
+Sets the properties used to generate Windlass text components. Must be an object of type TEXT_PROPERTIES. (required)

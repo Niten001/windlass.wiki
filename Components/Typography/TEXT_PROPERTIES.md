@@ -12,7 +12,7 @@ These properties can be accessed on the `this.props` variable for any structure/
 
 ```javascript
 class TEXT_PROPERTIES extends TYPOGRAPHY_PROPERTIES = {
-    TEXT_VARIANTS   variant     (optional) (Default: TEXT_VARIANTS.DEFAULT);
+    TEXT_VARIANTS   variant (optional) (Default: TEXT_VARIANTS.DEFAULT);
 };
 ```
 
@@ -22,4 +22,4 @@ class TEXT_PROPERTIES extends TYPOGRAPHY_PROPERTIES = {
 
 Type: [**TEXT_VARIANTS**](https://github.com/Niten001/windlass/wiki/TEXT_VARIANTS)
 
-Sets the *element tag* of the highest order element within the typography structure/component. (optional) (Default: TEXT_VARIANTS.DEFAULT)
+Sets the *element tag* of the highest order element within the text component. (optional) (Default: TEXT_VARIANTS.DEFAULT)
