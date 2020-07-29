@@ -9,7 +9,7 @@ UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Cite(
+String function Cite(
     QUOTE_PROPERTIES    props   (required),
 );
 ```

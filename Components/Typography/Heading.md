@@ -9,7 +9,7 @@ UID: [`[wl_bjrVc]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Heading(
+String function Heading(
     HEADING_PROPERTIES  props   (required),
 );
 ```

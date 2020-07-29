@@ -9,7 +9,7 @@ UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Link(
+String function Link(
     LINK_PROPERTIES     props   (required),
 );
 ```

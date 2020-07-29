@@ -9,7 +9,7 @@ UID: [`[wl_ZYWeZ]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Blockquote(
+String function Blockquote(
     QUOTE_PROPERTIES    props   (required),
 );
 ```

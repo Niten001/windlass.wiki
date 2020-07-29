@@ -2,14 +2,14 @@
 
 ## About
 
-UID: [`[wl_CmkOr]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L391) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_CmkOr]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L405) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Variable](https://github.com/Niten001/windlass/wiki/Variable) provides a function for generating Variable (*&lt;var&gt;*) components in accordance with the HTML5 specification.
 
 #### Syntax
 
 ```javascript
-String Variable(
+String function Variable(
     TYPOGRAPHY_PROPERTIES   props   (required),
 );
 ```

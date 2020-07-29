@@ -9,7 +9,7 @@ UID: [`[wl_ObnZD]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Text(
+String function Text(
     TEXT_PROPERTIES     props   (required),
 );
 ```

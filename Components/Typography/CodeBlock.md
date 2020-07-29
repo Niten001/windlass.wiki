@@ -9,7 +9,7 @@ UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String CodeBlock(
+String function CodeBlock(
     TYPOGRAPHY_PROPERTIES   props   (required),
 );
 ```

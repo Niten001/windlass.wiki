@@ -9,7 +9,7 @@ UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Code(
+String function Code(
     TYPOGRAPHY_PROPERTIES   props   (required),
 );
 ```

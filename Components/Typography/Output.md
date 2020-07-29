@@ -9,7 +9,7 @@ UID: [`[wl_XpUeE]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Output(
+String function Output(
     TYPOGRAPHY_PROPERTIES   props   (required),
 );
 ```

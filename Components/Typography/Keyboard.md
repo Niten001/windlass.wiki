@@ -9,7 +9,7 @@ UID: [`[wl_0dHQT]`](https://github.com/Niten001/windlass/blob/master/components/
 #### Syntax
 
 ```javascript
-String Keyboard(
+String function Keyboard(
     TYPOGRAPHY_PROPERTIES   props   (required),
 );
 ```
