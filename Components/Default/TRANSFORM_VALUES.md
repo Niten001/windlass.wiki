@@ -1,6 +1,8 @@
 [Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [TRANSFORM_VALUES](https://github.com/Niten001/windlass/wiki/TRANSFORM_VALUES)
 
-## About `[wl_bWc8v]`
+## About
+
+`[wl_bWc8v]`
 
 [TRANSFORM_VALUES](https://github.com/Niten001/windlass/wiki/TRANSFORM_VALUES) provides an enumurable interface for the possible values transform can take within component properties.
 
