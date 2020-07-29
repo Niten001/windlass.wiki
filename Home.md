@@ -1,3 +1,5 @@
+# Windlass Documentation
+
 ## About
 
 Welcome to the documentation for Windlass, a web framework built in JavaScript for Node.js based on the HTML5 specification.
