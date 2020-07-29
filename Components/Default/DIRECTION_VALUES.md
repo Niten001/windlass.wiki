@@ -2,7 +2,7 @@
 
 ## About
 
-`[wl_i9NPq]`
+[UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): `[wl_i9NPq]`
 
 [DIRECTION_VALUES](https://github.com/Niten001/windlass/wiki/DIRECTION_VALUES) provides an enumurable interface for the possible values direction can take within component properties.
 

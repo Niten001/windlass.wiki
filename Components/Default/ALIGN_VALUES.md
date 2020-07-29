@@ -2,7 +2,7 @@
 
 ## About
 
-`[wl_IFUSr]`
+[UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): `[wl_IFUSr]`
 
 [ALIGN_VALUES](https://github.com/Niten001/windlass/wiki/ALIGN_VALUES) provides an enumurable interface for the possible values alignment can take within component properties.
 

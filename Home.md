@@ -8,7 +8,7 @@ Welcome to the wiki for Windlass, a web framework built in Javascript for Node.j
 * [Extensions](https:///github.com/Niten001/windlass/wiki/Extensions)
 * [Structures](https:///github.com/Niten001/windlass/wiki/Structures)
 * [Templates](https:///github.com/Niten001/windlass/wiki/Templates)
-* [Utilities](https:///github.com/Niten001/windlass/wiki/Utilities)    
+* [Utilities](https:///github.com/Niten001/windlass/wiki/Utilities)
 
 ## Getting Started
 
