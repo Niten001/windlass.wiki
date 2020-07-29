@@ -6,7 +6,7 @@
 
 [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) provides an interface for the global properties used on all structures/components.
 
-These properties can be accessed on the `this.props` variable for any structure/component whose properties are either the [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) or an interface that extends the [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES).
+These properties can be accessed on the `this.props` variable for any structure/component whose properties are either of the type [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) or an interface that extends the [DEFAULT_PROPERTIES](https://github.com/Niten001/windlass/wiki/DEFAULT_PROPERTIES) type.
 
 #### Syntax
 

@@ -4,7 +4,7 @@
 
 [UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): [`[wl_i9NPq]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L21)
 
-[DIRECTION_VALUES](https://github.com/Niten001/windlass/wiki/DIRECTION_VALUES) provides an enumurable interface for the possible values direction can take within component properties.
+[DIRECTION_VALUES](https://github.com/Niten001/windlass/wiki/DIRECTION_VALUES) provides an enumerable interface for the possible values direction can take within component properties.
 
 #### Values
 

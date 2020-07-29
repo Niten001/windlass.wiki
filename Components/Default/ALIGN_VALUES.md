@@ -4,7 +4,7 @@
 
 [UID](https:///github.com/Niten001/windlass/wiki/Home#Unique-Identifier): [`[wl_IFUSr]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L11)
 
-[ALIGN_VALUES](https://github.com/Niten001/windlass/wiki/ALIGN_VALUES) provides an enumurable interface for the possible values alignment can take within component properties.
+[ALIGN_VALUES](https://github.com/Niten001/windlass/wiki/ALIGN_VALUES) provides an enumerable interface for the possible values alignment can take within component properties.
 
 #### Values
 
