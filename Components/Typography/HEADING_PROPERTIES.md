@@ -4,7 +4,7 @@
 
 UID: [`[wl_Qtw13]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L178) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
-[HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) provides an interface for the properties used on all HEADING components. [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
+[HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) provides an interface for the properties used on all Heading components. [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 
 These properties can be accessed on the `this.props` variable for any structure/component whose properties are either of the type [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) or an interface that extends the [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) type.
 
@@ -22,4 +22,4 @@ class HEADING_PROPERTIES extends TYPOGRAPHY_PROPERTIES = {
 
 Type: [**HEADING_VARIANTS**](https://github.com/Niten001/windlass/wiki/HEADING_VARIANTS)
 
-Sets the *element tag* of the highest order element within the heading component. (optional) (Default: HEADING_VARIANTS.DEFAULT)
+Sets the *element tag* of the highest order element within the Heading component. (optional) (Default: HEADING_VARIANTS.DEFAULT)

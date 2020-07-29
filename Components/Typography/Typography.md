@@ -13,7 +13,6 @@ This is the documentation for all Windlass typography components on the wiki for
 * [HEADING_VARIANTS](https://github.com/Niten001/windlass/wiki/HEADING_VARIANTS)
 * [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES)
 * [Heading](https://github.com/Niten001/windlass/wiki/Heading)
-* [HeadingGroup](https://github.com/Niten001/windlass/wiki/HeadingGroup)
 * [LINK_VARIANTS](https://github.com/Niten001/windlass/wiki/LINK_VARIANTS)
 * [LINK_PROPERTIES](https://github.com/Niten001/windlass/wiki/LINK_PROPERTIES)
 * [Link](https://github.com/Niten001/windlass/wiki/Link)

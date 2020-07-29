@@ -29,7 +29,7 @@ class DEFAULT_PROPERTIES = {
 
 Type: **String**
 
-Sets the *class* of the highest order element within the structure/component. (optional) (Default: "")
+Sets the *class* attribute of the highest order element within the structure/component. (optional) (Default: "")
 
 `content`
 
@@ -43,31 +43,31 @@ Sets the *content* of the structure/component. (optional) (Default: "")
 
 Type: [**DIRECTION_VALUES**](https://github.com/Niten001/windlass/wiki/DIRECTION_VALUES)
 
-Sets the *dir* of the highest order element within the structure/component. (optional) (Default: "")
+Sets the *dir* attribute of the highest order element within the structure/component. (optional) (Default: "")
 
 `id`
 
 Type: **String**
 
-Sets the *id* of the highest order element within the structure/component. (optional) (Default: "")
+Sets the *id* attribute of the highest order element within the structure/component. (optional) (Default: "")
 
 `language`
 
 Type: **String**
 
-Sets the *lang* of the highest order element within the structure/component. (optional) (Default: "")
+Sets the *lang* attribute of the highest order element within the structure/component. (optional) (Default: "")
 
 `style`
 
 Type: **String**
 
-Sets the *style* of the structure/component. (optional) (Default: undefined)
+Sets the *style* attribute of the structure/component. (optional) (Default: undefined)
 
 `title`
 
 Type: **String**
 
-Sets the *title* of the highest order element within the structure/component. (optional) (Default: "")
+Sets the *title* and *aria-label* attribute of the highest order element within the structure/component. (optional) (Default: "")
 
 `styleList`
 
