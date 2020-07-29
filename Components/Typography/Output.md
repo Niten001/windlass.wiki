@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_XpUeE]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L391) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_XpUeE]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L395) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Output](https://github.com/Niten001/windlass/wiki/Output) provides a function for generating Output (*&lt;samp&gt;*) components in accordance with the HTML5 specification.
 

@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_l42Im]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L133) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_l42Im]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L137) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [TEXT_PROPERTIES](https://github.com/Niten001/windlass/wiki/TEXT_PROPERTIES) provides an interface for the properties used on all Text components. [TEXT_PROPERTIES](https://github.com/Niten001/windlass/wiki/TEXT_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 

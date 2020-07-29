@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_ZYWeZ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L321) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_ZYWeZ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L325) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Blockquote](https://github.com/Niten001/windlass/wiki/Blockquote) provides a function for generating Blockquote components in accordance with the HTML5 specification.
 

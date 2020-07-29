@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L335) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L339) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Cite](https://github.com/Niten001/windlass/wiki/Cite) provides a function for generating Cite components in accordance with the HTML5 specification.
 

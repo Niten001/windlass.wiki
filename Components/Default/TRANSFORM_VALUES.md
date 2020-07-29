@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_bWc8v]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L37) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_bWc8v]`](https://github.com/Niten001/windlass/blob/master/components/default/default.js#L40) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [TRANSFORM_VALUES](https://github.com/Niten001/windlass/wiki/TRANSFORM_VALUES) provides an enumerable interface for the possible values transform can take within component properties.
 

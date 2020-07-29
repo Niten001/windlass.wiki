@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_0dHQT]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L377) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_0dHQT]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L381) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Keyboard](https://github.com/Niten001/windlass/wiki/Keyboard) provides a function for generating Keyboard (*&lt;kbd&gt;*) components in accordance with the HTML5 specification.
 

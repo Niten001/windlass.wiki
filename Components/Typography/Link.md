@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L274) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L278) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LINK](https://github.com/Niten001/windlass/wiki/LINK) provides a function for generating Link (*&lt;a&gt;*) components in accordance with the HTML5 specification.
 

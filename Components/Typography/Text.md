@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_ObnZD]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L152) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_ObnZD]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L156) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Text](https://github.com/Niten001/windlass/wiki/Text) provides a function for generating Text components in accordance with the HTML5 specification.
 

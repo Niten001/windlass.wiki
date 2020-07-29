@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_Ok39p]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L229) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_Ok39p]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L233) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LINK_PROPERTIES](https://github.com/Niten001/windlass/wiki/LINK_PROPERTIES) provides an interface for the properties used on all link components. [LINK_PROPERTIES](https://github.com/Niten001/windlass/wiki/LINK_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 

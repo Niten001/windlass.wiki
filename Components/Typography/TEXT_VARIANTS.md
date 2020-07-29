@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_bMurR]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L115) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_bMurR]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L119) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [TEXT_VARIANTS](https://github.com/Niten001/windlass/wiki/TEXT_VARIANTS) provides an enumerable interface for the possible variants a text component can take.
 

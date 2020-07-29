@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_gWlze]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L211) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_gWlze]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L215) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LINK_VARIANTS](https://github.com/Niten001/windlass/wiki/LINK_VARIANTS) provides an enumerable interface for the possible variants a link component can take.
 
