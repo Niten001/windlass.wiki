@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_bjrVc]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L201) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_bjrVc]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L180) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Heading](https://github.com/Niten001/windlass/wiki/Heading) provides a function for generating Heading components in accordance with the HTML5 specification.
 
@@ -10,7 +10,7 @@ UID: [`[wl_bjrVc]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String function Heading(
-    HEADING_PROPERTIES  props   (required),
+    HEADING_PROPERTIES  props   (optional),
 );
 ```
 
@@ -20,4 +20,4 @@ String function Heading(
 
 Type: [**HEADING_PROPERTIES**](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES)
 
-Sets the properties used to generate Windlass Heading components. Must be an object of type HEADING_PROPERTIES. (required)
+Sets the properties used to generate Windlass Heading components. Must be an object of type HEADING_PROPERTIES. (optional)

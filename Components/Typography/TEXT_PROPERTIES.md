@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_l42Im]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L137) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_l42Im]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L108) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [TEXT_PROPERTIES](https://github.com/Niten001/windlass/wiki/TEXT_PROPERTIES) provides an interface for the properties used on all Text components. [TEXT_PROPERTIES](https://github.com/Niten001/windlass/wiki/TEXT_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 
@@ -12,14 +12,14 @@ These properties can be accessed on the `this.props` variable for any structure/
 
 ```javascript
 class TEXT_PROPERTIES extends TYPOGRAPHY_PROPERTIES = {
-    TEXT_VARIANTS   variant (optional) (Default: TEXT_VARIANTS.DEFAULT);
+    TEXT_VALUES     value   (optional) (Default: TEXT_VALUES.DEFAULT);
 };
 ```
 
 #### Members
 
-`variant`
+`value`
 
-Type: [**TEXT_VARIANTS**](https://github.com/Niten001/windlass/wiki/TEXT_VARIANTS)
+Type: [**TEXT_VALUES**](https://github.com/Niten001/windlass/wiki/TEXT_VALUES)
 
-Sets the *element tag* of the highest order element within the Text component. (optional) (Default: TEXT_VARIANTS.DEFAULT)
+Sets the *element tag* of the highest order element within the Text component. (optional) (Default: TEXT_VALUES.DEFAULT)

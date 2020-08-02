@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L339) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L355) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Cite](https://github.com/Niten001/windlass/wiki/Cite) provides a function for generating Cite components in accordance with the HTML5 specification.
 
@@ -10,7 +10,7 @@ UID: [`[wl_2VWOQ]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String function Cite(
-    QUOTE_PROPERTIES    props   (required),
+    QUOTE_PROPERTIES    props   (optional),
 );
 ```
 
@@ -20,4 +20,4 @@ String function Cite(
 
 Type: [**QUOTE_PROPERTIES**](https://github.com/Niten001/windlass/wiki/QUOTE_PROPERTIES)
 
-Sets the properties used to generate Windlass Cite components. Must be an object of type QUOTE_PROPERTIES. (required)
+Sets the properties used to generate Windlass Cite components. Must be an object of type QUOTE_PROPERTIES. (optional)

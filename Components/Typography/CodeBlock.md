@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L367) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L403) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [CodeBlock](https://github.com/Niten001/windlass/wiki/CodeBlock) provides a function for generating CodeBlock (*&lt;pre&gt;&lt;code&gt;*)components in accordance with the HTML5 specification.
 
@@ -10,7 +10,7 @@ UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String function CodeBlock(
-    TYPOGRAPHY_PROPERTIES   props   (required),
+    TYPOGRAPHY_PROPERTIES   props   (optional),
 );
 ```
 
@@ -20,4 +20,4 @@ String function CodeBlock(
 
 Type: [**TYPOGRAPHY_PROPERTIES**](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES)
 
-Sets the properties used to generate Windlass CodeBlock components. Must be an object of type TYPOGRAPHY_PROPERTIES. (required)
+Sets the properties used to generate Windlass CodeBlock components. Must be an object of type TYPOGRAPHY_PROPERTIES. (optional)

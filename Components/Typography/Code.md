@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L353) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L379) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Code](https://github.com/Niten001/windlass/wiki/Code) provides a function for generating Code components in accordance with the HTML5 specification.
 
@@ -10,7 +10,7 @@ UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String function Code(
-    TYPOGRAPHY_PROPERTIES   props   (required),
+    TYPOGRAPHY_PROPERTIES   props   (optional),
 );
 ```
 
@@ -20,4 +20,4 @@ String function Code(
 
 Type: [**TYPOGRAPHY_PROPERTIES**](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES)
 
-Sets the properties used to generate Windlass Code components. Must be an object of type TYPOGRAPHY_PROPERTIES. (required)
+Sets the properties used to generate Windlass Code components. Must be an object of type TYPOGRAPHY_PROPERTIES. (optional)

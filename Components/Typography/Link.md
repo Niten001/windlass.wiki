@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L278) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L262) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LINK](https://github.com/Niten001/windlass/wiki/LINK) provides a function for generating Link (*&lt;a&gt;*) components in accordance with the HTML5 specification.
 
@@ -10,7 +10,7 @@ UID: [`[wl_3bint]`](https://github.com/Niten001/windlass/blob/master/components/
 
 ```javascript
 String function Link(
-    LINK_PROPERTIES     props   (required),
+    LINK_PROPERTIES     props   (optional),
 );
 ```
 
@@ -20,4 +20,4 @@ String function Link(
 
 Type: [**LINK_PROPERTIES**](https://github.com/Niten001/windlass/wiki/LINK_PROPERTIES)
 
-Sets the properties used to generate Windlass Link components. Must be an object of type LINK_PROPERTIES. (required)
+Sets the properties used to generate Windlass Link components. Must be an object of type LINK_PROPERTIES. (optional)
