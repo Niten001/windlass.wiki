@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_CmkOr]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L475) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_CmkOr]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L475) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Variable](https://github.com/Niten001/windlass/wiki/Variable) provides a function for generating Variable (*&lt;var&gt;*) components in accordance with the HTML5 specification.
 

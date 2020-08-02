@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_Qtw13]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L164) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_Qtw13]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L164) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) provides an interface for the properties used on all Heading components. [HEADING_PROPERTIES](https://github.com/Niten001/windlass/wiki/HEADING_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 

@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_E0boS]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L547) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_E0boS]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L547) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [UnorderedList](https://github.com/Niten001/windlass/wiki/UnorderedList) provides a function for generating UnorderedList components in accordance with the HTML5 specification.
 

@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_hik03]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L601) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_hik03]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L601) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [ListItem](https://github.com/Niten001/windlass/wiki/ListItem) provides a function for generating ListItem components in accordance with the HTML5 specification.
 

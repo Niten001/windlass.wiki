@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_8JS8I]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L152) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_8JS8I]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L152) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [HEADING_VALUES](https://github.com/Niten001/windlass/wiki/HEADING_VALUES) provides an enumerable interface for the possible values a heading component can take.
 

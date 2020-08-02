@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_6uXaS]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L305) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_6uXaS]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L305) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Quote](https://github.com/Niten001/windlass/wiki/Quote) provides a function for generating Quote (*&lt;q&gt;*) components in accordance with the HTML5 specification.
 

@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_wstml]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L680) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_wstml]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L680) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [DescriptiveTerm](https://github.com/Niten001/windlass/wiki/DescriptiveTerm) provides a function for generating DescriptiveTerm components in accordance with the HTML5 specification.
 

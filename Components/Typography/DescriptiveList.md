@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_2FBq8]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L628) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_2FBq8]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L628) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [DescriptiveList](https://github.com/Niten001/windlass/wiki/DescriptiveList) provides a function for generating DescriptiveList components in accordance with the HTML5 specification.
 

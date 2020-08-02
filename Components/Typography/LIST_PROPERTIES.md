@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_k6p3w]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L528) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_k6p3w]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L528) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LIST_PROPERTIES](https://github.com/Niten001/windlass/wiki/LIST_PROPERTIES) provides an interface for the properties used on all list components. [LIST_PROPERTIES](https://github.com/Niten001/windlass/wiki/LIST_PROPERTIES) extends the [TYPOGRAPHY_PROPERTIES](https://github.com/Niten001/windlass/wiki/TYPOGRAPHY_PROPERTIES) type.
 

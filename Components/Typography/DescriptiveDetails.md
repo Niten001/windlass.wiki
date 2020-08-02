@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_h5v9B]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L654) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_h5v9B]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L654) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [DescriptiveDetails](https://github.com/Niten001/windlass/wiki/DescriptiveDetails) provides a function for generating DescriptiveDetails components in accordance with the HTML5 specification.
 

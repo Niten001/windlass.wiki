@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L379) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_pnrIT]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L379) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [Code](https://github.com/Niten001/windlass/wiki/Code) provides a function for generating Code components in accordance with the HTML5 specification.
 

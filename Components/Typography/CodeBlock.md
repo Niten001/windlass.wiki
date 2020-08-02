@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L403) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_R5EKV]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L403) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [CodeBlock](https://github.com/Niten001/windlass/wiki/CodeBlock) provides a function for generating CodeBlock (*&lt;pre&gt;&lt;code&gt;*)components in accordance with the HTML5 specification.
 

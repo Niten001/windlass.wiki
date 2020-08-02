@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_5Nhro]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L574) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_5Nhro]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L574) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [OrderedList](https://github.com/Niten001/windlass/wiki/OrderedList) provides a function for generating OrderedList components in accordance with the HTML5 specification.
 

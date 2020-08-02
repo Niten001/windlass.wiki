@@ -2,7 +2,7 @@
 
 ## About
 
-UID: [`[wl_ktd0C]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L499) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
+UID: [`[wl_ktd0C]`](https://github.com/Niten001/windlass/blob/master/src/components/typography/typography.js#L499) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
 [LIST_VALUES](https://github.com/Niten001/windlass/wiki/LIST_VALUES) provides an enumerable interface for the possible values a list component can take.
 
