@@ -20,7 +20,7 @@ This is the documentation for all Windlass typography components on the wiki for
 * [Blockquote](https://github.com/Niten001/windlass/wiki/Blockquote)
 * [Cite](https://github.com/Niten001/windlass/wiki/Cite)
 * [Code](https://github.com/Niten001/windlass/wiki/Code)
-* [Code Block](https://github.com/Niten001/windlass/wiki/Code Block)
+* [CodeBlock](https://github.com/Niten001/windlass/wiki/CodeBlock)
 * [Keyboard](https://github.com/Niten001/windlass/wiki/Keyboard)
 * [Output](https://github.com/Niten001/windlass/wiki/Output)
 * [Variable](https://github.com/Niten001/windlass/wiki/Variable)
