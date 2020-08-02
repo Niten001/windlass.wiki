@@ -1,10 +1,10 @@
-[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [Descriptive List](https://github.com/Niten001/windlass/wiki/Descriptive List)
+[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [DescriptiveList](https://github.com/Niten001/windlass/wiki/DescriptiveList)
 
 ## About
 
 UID: [`[wl_2FBq8]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L628) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
-[Descriptive List](https://github.com/Niten001/windlass/wiki/Descriptive List) provides a function for generating Descriptive List components in accordance with the HTML5 specification.
+[DescriptiveList](https://github.com/Niten001/windlass/wiki/DescriptiveList) provides a function for generating DescriptiveList components in accordance with the HTML5 specification.
 
 #### Syntax
 

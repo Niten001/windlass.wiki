@@ -1,10 +1,10 @@
-[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [Descriptive Term](https://github.com/Niten001/windlass/wiki/Descriptive Term)
+[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [DescriptiveTerm](https://github.com/Niten001/windlass/wiki/DescriptiveTerm)
 
 ## About
 
 UID: [`[wl_wstml]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L680) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
-[Descriptive Term](https://github.com/Niten001/windlass/wiki/Descriptive Term) provides a function for generating Descriptive Term components in accordance with the HTML5 specification.
+[DescriptiveTerm](https://github.com/Niten001/windlass/wiki/DescriptiveTerm) provides a function for generating DescriptiveTerm components in accordance with the HTML5 specification.
 
 #### Syntax
 

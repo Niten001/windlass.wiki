@@ -1,10 +1,10 @@
-[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [List Item](https://github.com/Niten001/windlass/wiki/List Item)
+[Home](https:///github.com/Niten001/windlass/wiki/) / [Components](https:///github.com/Niten001/windlass/wiki/Components) / [Typography](https:///github.com/Niten001/windlass/wiki/Typography) / [ListItem](https://github.com/Niten001/windlass/wiki/ListItem)
 
 ## About
 
 UID: [`[wl_hik03]`](https://github.com/Niten001/windlass/blob/master/components/typography/typography.js#L601) [<sup>\[?\]</sup>](https://github.com/Niten001/windlass/wiki#unique-identifier-uid)
 
-[List Item](https://github.com/Niten001/windlass/wiki/List Item) provides a function for generating List Item components in accordance with the HTML5 specification.
+[ListItem](https://github.com/Niten001/windlass/wiki/ListItem) provides a function for generating ListItem components in accordance with the HTML5 specification.
 
 #### Syntax
 
